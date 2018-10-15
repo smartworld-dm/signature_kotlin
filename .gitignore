@@ -66,3 +66,8 @@ fastlane/screenshots
 fastlane/test_output
 fastlane/readme.md
 .DS_Store
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
